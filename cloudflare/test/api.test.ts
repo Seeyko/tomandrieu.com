@@ -121,6 +121,12 @@ describe('admin API and share links', () => {
 });
 
 describe('routing', () => {
+  it('sends the old webmail host to the Resend inboxes', async () => {
+    const res = await call('/webmail/', {}, 'mail.tomandrieu.com');
+    expect(res.status).toBe(302);
+    expect(res.headers.get('Location')).toBe('https://resend.com/inboxes');
+  });
+
   it('redirects www to the apex', async () => {
     const res = await call('/blog/?lang=en', {}, 'www.tomandrieu.com');
     expect(res.status).toBe(301);
