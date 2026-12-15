@@ -107,11 +107,16 @@ async function staticSite(req: Request, env: Env, path: string): Promise<Respons
   return res;
 }
 
+const MAIL_INBOX_URL = 'https://resend.com/inboxes';
+
 export default {
   async fetch(req: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(req.url);
     const path = url.pathname;
     const host = url.hostname;
+
+    // Old poste.io webmail: mail now lives in Resend inboxes.
+    if (host === 'mail.tomandrieu.com') return Response.redirect(MAIL_INBOX_URL, 302);
 
     if (host.startsWith('www.')) {
       url.hostname = host.slice(4);
