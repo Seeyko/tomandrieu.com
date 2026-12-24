@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:45:11Z",
+  "updated": "2026-12-24T07:45:13Z",
   "accounts": {
     "x": {
       "handle": "TomAndrieu96707",
@@ -7,6 +7,398 @@
     }
   },
   "posts": [
+    {
+      "id": "x:2135898427250626656",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135898427250626656",
+      "text": "ENFIN !! ça fait tellement longtemps que je ne sers plus qu'a une chose: me connecter aux sites que Claude veut utiliser à ma placee\nParceque \"niania je me log pas a ta place c'est dangereux\"\n\nmiam le poulet https://t.co/qpjZuAzfKm",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:40:42.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 3,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135897775460245772",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135897775460245772",
+      "text": "@IV2FI Opus 5.6 est crack pour les FX/SFX je trouve, ça y est, enfin moins de slop !\nTu penses c'est dans combien de mois que en 1 ou 2 prompt on pourra avoir la qualité de https://t.co/Jsl9taMAlD 😅 ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:38:07.000Z",
+      "hasMedia": false,
+      "hasLink": true,
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "IV2FI"
+      ]
+    },
+    {
+      "id": "x:2135896677957410948",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135896677957410948",
+      "text": "@FuturLucide Il est juste censé prédire le prochain token cet enculé !!!\nMais bordel il va ce passer quoi en 2027 ? Je pète mon crâne",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:33:45.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "FuturLucide"
+      ]
+    },
+    {
+      "id": "x:2135895947519676631",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135895947519676631",
+      "text": "@uub_reincarnati J'ai refais ma mezzannine et on essayer de calculer des trucs avec un pote car on aime bien... au final 1h30 de calcul on a arrêté, le lendemain matin j'ai demandé a claude il a tout calculé en 5m + ma fait une visu en 3D pour que je comprenne et tout, vrmt le monde de fou",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:30:51.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 21,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "uub_reincarnati"
+      ]
+    },
+    {
+      "id": "x:2135893243980382519",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135893243980382519",
+      "text": "Not made for X because my users are not here but damn, Opus 5.6 is cooking at launch videos.\nPrevious models always had those \"slop\" AI feels to it, even in the audio, but know... it's at a level i can't feel the slop anymore.\nThere is no slop, or its beyond my level i don't know https://t.co/S49h7WFVxi",
+      "lang": "en",
+      "publishedAt": "2026-12-24T00:20:06.000Z",
+      "hasMedia": true,
+      "hasLink": false,
+      "metrics": {
+        "views": 14,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135892131478749389",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135892131478749389",
+      "text": "@himselfprod J'ai rien contre le site de listing en soi mais c'est un peu boring, et desfois c'est cool d'avoir des alternatives visuelles pour mieux ce rendre compte !",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:15:41.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "himselfprod"
+      ]
+    },
+    {
+      "id": "x:2135892008787206287",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135892008787206287",
+      "text": "@himselfprod Demande à Opus 5.6 de te faire de la 3D et des maps topographique avec une timeline historique pour mieux visualiser la data d'une manière un peu + fun qu'un site de listings comme ça.\nOn verra facilement qu'il neige de moins en moins ça peut être cool de le visualiser ;)",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:15:12.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 13,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "himselfprod"
+      ]
+    },
+    {
+      "id": "x:2135888814971461809",
+      "platform": "x",
+      "kind": "thread",
+      "url": "https://x.com/TomAndrieu96707/status/2135888814971461809",
+      "text": "Si votre but est d'amassez du capital ça peut faire effet sur la masse qui n'a pas encore compris l'ampleur de cette évolution certes... Mais nous avons une technologie incroyable entre les mains, servez-vous en pour produire des choses qui seront utile pour le long terme",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:02:31.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "thread": {
+        "id": "x:2135888810278109381",
+        "index": 3,
+        "total": 3
+      }
+    },
+    {
+      "id": "x:2135888813138620873",
+      "platform": "x",
+      "kind": "thread",
+      "url": "https://x.com/TomAndrieu96707/status/2135888813138620873",
+      "text": "..atteindre avec 5-20 prompts c'est vraiment délirant.\nOui les one shot sont impressionant et permettent de benchmark un peu mais il faut vraiment réfléchir aux conséquences de ces productions one shot un peu slopesque. Servent-elle vraiment ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:02:30.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "thread": {
+        "id": "x:2135888810278109381",
+        "index": 2,
+        "total": 3
+      }
+    },
+    {
+      "id": "x:2135888810278109381",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135888810278109381",
+      "text": "J'appliquais et j'ai déjà donné tout ces conseils aux équipes chez CBA avant de partir, surtout le #12 qui je trouve est encore + important depuis Opus 5.6\nJe rajouterais en +: \nNe soyez pas satisfait du \"one prompt shot\", le niveau de qualité qu'on peut.. https://t.co/yjWscgOEOL",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T00:02:29.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 10,
+        "likes": 0,
+        "replies": 2,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "thread": {
+        "id": "x:2135888810278109381",
+        "index": 1,
+        "total": 3
+      }
+    },
+    {
+      "id": "x:2135883317073629542",
+      "platform": "x",
+      "kind": "post",
+      "url": "https://x.com/TomAndrieu96707/status/2135883317073629542",
+      "text": "@AnthropicAI laché 5.6 + le x2 + reset avant Noël, vous avez du sang sur les mains, je suis à la bourre sur tout mes cadeaux, mais qu'est ce que je m'amuse.\nOpus 5.6 c'est vraiment une folie, la qualité de ce qu'il produit est vraiment phénoménale ça n'a rien à voir avec 5.5",
+      "lang": "fr",
+      "publishedAt": "2026-12-23T23:40:40.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 7,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135733154195620231",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135733154195620231",
+      "text": "@MajinStory 3 ans t’es optimiste",
+      "lang": "en",
+      "publishedAt": "2026-12-23T13:43:58.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 83,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "MajinStory"
+      ]
+    },
+    {
+      "id": "x:2135722825772421272",
+      "platform": "x",
+      "kind": "post",
+      "url": "https://x.com/TomAndrieu96707/status/2135722825772421272",
+      "text": "Opus 5.6 + x2 usage + free reset from anthropic are really on a different level... \nI've done so much since yesterday, while i didn't even achieved to setup an environement in Codex.....",
+      "lang": "en",
+      "publishedAt": "2026-12-23T13:02:56.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 77,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135540664372715582",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135540664372715582",
+      "text": "this is the way https://t.co/HUFNIPYmH0",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:59:05.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 15,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135537903484993796",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135537903484993796",
+      "text": "@kitlangton @blood_lang I though you were on the marketing team or something with all the videos lmao\nin fact.. i still don't know, you may be ?",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:48:07.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "kitlangton",
+        "blood_lang"
+      ]
+    },
+    {
+      "id": "x:2135535520545386695",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135535520545386695",
+      "text": "I was saying increase in 3D modeling was the beginning of trying to simulate our reality for RL in \"real\" world... But well... this is another approach to the problem https://t.co/w20bOyMnjR",
+      "lang": "en",
+      "publishedAt": "2026-12-23T00:38:39.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 111,
+        "likes": 2,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2135400207827251478",
+      "platform": "x",
+      "kind": "thread",
+      "url": "https://x.com/TomAndrieu96707/status/2135400207827251478",
+      "text": "no insider knowledge, sorry",
+      "lang": "en",
+      "publishedAt": "2026-12-22T15:40:58.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 2,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "thread": {
+        "id": "x:2135400127917670449",
+        "index": 2,
+        "total": 2
+      }
+    },
+    {
+      "id": "x:2135400127917670449",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2135400127917670449",
+      "text": "Pretty sure it's because AI needs this to better simulate our world. Being good at 3D, physics, motion etc. is one of the keys to better RL environments.\n\nOnce AI can run even part of our physics and biology inside a chip and train itself on it... https://t.co/lD7MRITE00",
+      "lang": "en",
+      "publishedAt": "2026-12-22T15:40:38.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 14,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "thread": {
+        "id": "x:2135400127917670449",
+        "index": 1,
+        "total": 2
+      }
+    },
+    {
+      "id": "x:2135165219957510243",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2135165219957510243",
+      "text": "@seflless Bro i was making those with Opus 5.5, they take it a step further once again ! \nhttps://t.co/gkkKAIjD9d",
+      "lang": "en",
+      "publishedAt": "2026-12-22T00:07:12.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 2160,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 1
+      },
+      "inReplyTo": [
+        "seflless"
+      ]
+    },
     {
       "id": "x:2133710055111336150",
       "platform": "x",
