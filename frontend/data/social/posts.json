@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:45:13Z",
+  "updated": "2026-12-28T07:45:12Z",
   "accounts": {
     "x": {
       "handle": "TomAndrieu96707",
@@ -7,6 +7,348 @@
     }
   },
   "posts": [
+    {
+      "id": "x:2136917870500282539",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136917870500282539",
+      "text": "@hichamg2s Le context switching entre ce que tu dis et les infos au dessus m’a eu mdr j’ai compris aucun des deux 😂",
+      "lang": "fr",
+      "publishedAt": "2026-12-26T20:11:36.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "hichamg2s"
+      ]
+    },
+    {
+      "id": "x:2136858376219119637",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136858376219119637",
+      "text": "@iFeyz2 Stylé, yas moyen de test ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-26T16:15:12.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 2022,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "iFeyz2"
+      ]
+    },
+    {
+      "id": "x:2136280979526598869",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136280979526598869",
+      "text": "@ChaseHDalton If you think he is so great, just train him about AI and delegate work to him. Make him learn the tight itération loop and be sure you are aligned with bigger goals with him and just give him a cut on all work he do for you (you just bring clients) ? We are all humans 🫶",
+      "lang": "en",
+      "publishedAt": "2026-12-25T02:00:50.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 56,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "ChaseHDalton"
+      ]
+    },
+    {
+      "id": "x:2136279433329971687",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136279433329971687",
+      "text": "@hichamg2s Tu veux pas tenter de faire en EN ? Clone ta voix sur eleven labs et c’est parti \nLa majorité des sujets de la tech sont international en ce moment et je pense même que yas + de public ailleurs.\nAprès jsp si dans les sujets tu comptes parler de truc pur FR ou pas ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-25T01:54:41.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 17,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "hichamg2s"
+      ]
+    },
+    {
+      "id": "x:2136278873847329191",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2136278873847329191",
+      "text": "Les dev de demain sont drastiquement différents des dev d’hier. \nAllez regarder ce fabuleux humain qui parle de sujets importants svp et n’hésitez pas à être critique il adore ça 🫶\nLa capacité d’adaptation de cet homme est magnifique (en + de sa douce voix) https://t.co/B4zeVKaw8E",
+      "lang": "fr",
+      "publishedAt": "2026-12-25T01:52:28.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 22,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2136277301499146508",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136277301499146508",
+      "text": "@hichamg2s 3’30 j’irais pas voir mais les petits format sur X là je vais m’en délecter miam miam 🫶",
+      "lang": "fr",
+      "publishedAt": "2026-12-25T01:46:13.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 8,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "hichamg2s"
+      ]
+    },
+    {
+      "id": "x:2136056453072863678",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136056453072863678",
+      "text": "@AureaLibe @thismacapital D’accord le libérateur",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T11:08:39.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "AureaLibe",
+        "thismacapital"
+      ]
+    },
+    {
+      "id": "x:2136055869674512562",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136055869674512562",
+      "text": "@clio3bornee10k @thismacapital @AureaLibe Tant que ton objectif c’est de faire + quali et de rendre un réel service aux personnes qui visionnent et pas juste faire du contenu slop pour stat c’est déjà bien mieux",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T11:06:19.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 21,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "clio3bornee10k",
+        "thismacapital",
+        "AureaLibe"
+      ]
+    },
+    {
+      "id": "x:2136052354004787600",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136052354004787600",
+      "text": "@AureaLibe @thismacapital Relis ta bio ? Tu crois ce genre de slop aide le peuple ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T10:52:21.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 28,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "AureaLibe",
+        "thismacapital"
+      ]
+    },
+    {
+      "id": "x:2136049049111548352",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136049049111548352",
+      "text": "@AureaLibe @thismacapital ptdr quand même fait un effort intelluctuel 5 minutes stp",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T10:39:13.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "AureaLibe",
+        "thismacapital"
+      ]
+    },
+    {
+      "id": "x:2136039802197749968",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136039802197749968",
+      "text": "@thismacapital @AureaLibe les gens choisissent d'investir leurs temps mais en créant ce contenu tu contribues a la perte en qualité globale de l'humanité. Et c'est dommage mais je comprends ton objectif, comme t'as dit chacun le sien",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T10:02:29.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 113,
+        "likes": 1,
+        "replies": 2,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "thismacapital",
+        "AureaLibe"
+      ]
+    },
+    {
+      "id": "x:2136039787362680990",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136039787362680990",
+      "text": "@thismacapital @AureaLibe Ce n'est pas parceque les gens s'en foutent et consomment que c'est bien de leurs produirent cela. En tant qu'humain tu ne veux pas te demander l'effet que ça a sur leurs cerveaux la mise à disposition de contenu slopesque comme ça sur les réseaux ?\nTu n'es pas responsable de ou",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T10:02:25.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 112,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "thismacapital",
+        "AureaLibe"
+      ]
+    },
+    {
+      "id": "x:2136035963705159768",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136035963705159768",
+      "text": "@thismacapital Chacun sa vision de la vie, la mienne est d'essayer de rendre le monde meilleur. Pas \"d'optimiser MON temps/return\"\nMais merci de ta contribution",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T09:47:14.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 130,
+        "likes": 1,
+        "replies": 2,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "thismacapital"
+      ]
+    },
+    {
+      "id": "x:2136033778586067309",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136033778586067309",
+      "text": "@thismacapital Tu fais des vues mais c'est slopesque comme animation... Si c'est à ça que ce bute les jeunes sur tiktok et que c'est ça le futur de l'animation, du divertissement et du storytelling c'est triste... Quelques prompts de + et tu peux faire bien + quali avec 5.6 en plus :(",
+      "lang": "fr",
+      "publishedAt": "2026-12-24T09:38:33.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 325,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "thismacapital"
+      ]
+    },
+    {
+      "id": "x:2136030742060917242",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136030742060917242",
+      "text": "@mgdowns67 @seflless Sometimes the measurment where wrong but one I ask him to create a real 3D env of my garage and that I double check the dimensions, all future builds where good because he has the right tools to measure and verify",
+      "lang": "en",
+      "publishedAt": "2026-12-24T09:26:29.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 5,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "mgdowns67",
+        "seflless"
+      ]
+    },
+    {
+      "id": "x:2136030491283279964",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2136030491283279964",
+      "text": "@mgdowns67 @seflless Lmao, don’t know if you refer to what I’ve build but i had spare wood because after Opus 4.8 made the plan i decide to make our mezzanine smaller.\nBut all his calculation were right… and Opus 5.6 it’s even better !\nAnd no they are not one shot :)",
+      "lang": "en",
+      "publishedAt": "2026-12-24T09:25:29.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 12,
+        "likes": 0,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "mgdowns67",
+        "seflless"
+      ]
+    },
     {
       "id": "x:2135898427250626656",
       "platform": "x",
