@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:45:12Z",
+  "updated": "2026-12-31T07:45:00Z",
   "accounts": {
     "x": {
       "handle": "TomAndrieu96707",
@@ -7,6 +7,171 @@
     }
   },
   "posts": [
+    {
+      "id": "x:2138378613754097910",
+      "platform": "x",
+      "kind": "quote",
+      "url": "https://x.com/TomAndrieu96707/status/2138378613754097910",
+      "text": "Had a looot of fun building this, it’s also the new design system for our socials posts https://t.co/HbhlD4SAJY",
+      "lang": "en",
+      "publishedAt": "2026-12-30T20:56:05.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 11,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      }
+    },
+    {
+      "id": "x:2138271957237788885",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2138271957237788885",
+      "text": "@justfizzbuzz lmao, my sisters sending me « how do i deploy this ? » and me responding like I’m talking to a colleague « create an account on cloudflare and use their workers, maybe add R2 backup if needed » and « oh btw don’t worry if you didn’t understand, just send it to your Claude »",
+      "lang": "en",
+      "publishedAt": "2026-12-30T13:52:16.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 39,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "justfizzbuzz"
+      ]
+    },
+    {
+      "id": "x:2138045773539377423",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2138045773539377423",
+      "text": "@im_bulent Cloudflare + VPS selon les besoins",
+      "lang": "en",
+      "publishedAt": "2026-12-29T22:53:30.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 34,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "im_bulent"
+      ]
+    },
+    {
+      "id": "x:2138043429816795551",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2138043429816795551",
+      "text": "@lintropreneur Bah si tu y a droit ? Suffit de faire la demande sur le programme beta ! Ca fais + d’1 mois je les ai et vraiment c’est une tuuuuerie.\nJe me bute dessus et c’est game changer. Un autre paradigme et c’est pour ça j’ai trop hâte duet car j’ai espoir ce soir encore 1 cran au dessus",
+      "lang": "fr",
+      "publishedAt": "2026-12-29T22:44:11.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 30,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "lintropreneur"
+      ]
+    },
+    {
+      "id": "x:2137830067871080517",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2137830067871080517",
+      "text": "@vincepanik Et du coup les équipes derrières ? Certes gain de temps/argent/productivité pour l’entreprise; mais tu as pensé aux employées qui vont ce voir installer un nouvel outil et rendre leurs taffs caduques du jour au lendemain ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-29T08:36:21.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 17,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "vincepanik"
+      ]
+    },
+    {
+      "id": "x:2137717668408869194",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2137717668408869194",
+      "text": "@raroque Love it ! So much fun to build with AI, I’ve been working on something that look a lot like this the past week for RideMyPark https://t.co/2YT8TXaOe8",
+      "lang": "en",
+      "publishedAt": "2026-12-29T01:09:43.000Z",
+      "hasMedia": true,
+      "hasLink": false,
+      "metrics": {
+        "views": 36,
+        "likes": 1,
+        "replies": 0,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "raroque"
+      ]
+    },
+    {
+      "id": "x:2137705626155581608",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2137705626155581608",
+      "text": "@vincepanik Je trouve que les outils clef en mains n’ont pas trop d’avenir. D’ici 6 mois n’importe qui pourra le coder lui même (ou avoir son petit cousin qui lui fait) ou alors allez démarcher l’entreprise et lui proposer de lui faire sur mesure pour 1/4 de ton tarif j’imagine…",
+      "lang": "fr",
+      "publishedAt": "2026-12-29T00:21:52.000Z",
+      "hasMedia": false,
+      "hasLink": false,
+      "metrics": {
+        "views": 11,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "vincepanik"
+      ]
+    },
+    {
+      "id": "x:2137534645952520549",
+      "platform": "x",
+      "kind": "reply",
+      "url": "https://x.com/TomAndrieu96707/status/2137534645952520549",
+      "text": "@vincepanik Same: https://t.co/YxjuJoQuBs, mais les posts X et les réponses full IA ça me fout un peu la gerbe mais bon courage à toi quand même :)\nC'est quoi l'objectif principal de ton entreprise ?",
+      "lang": "fr",
+      "publishedAt": "2026-12-28T13:02:27.000Z",
+      "hasMedia": false,
+      "hasLink": true,
+      "metrics": {
+        "views": 28,
+        "likes": 1,
+        "replies": 1,
+        "reposts": 0,
+        "bookmarks": 0
+      },
+      "inReplyTo": [
+        "vincepanik"
+      ]
+    },
     {
       "id": "x:2136917870500282539",
       "platform": "x",
